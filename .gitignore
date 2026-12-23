@@ -1,0 +1,9 @@
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backups / temp
+*.bak*
+*.tmp*
